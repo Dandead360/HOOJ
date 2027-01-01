@@ -1,0 +1,24 @@
+{
+  "name": "Equine Reader Professional 5.6",
+  "short_name": "Equine Reader 5.6",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f3",
+  "theme_color": "#172b28",
+  "description": "نسخه ۵.۶ با هایلایت مستقیم واژه‌ها در لایه متن PDF",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
